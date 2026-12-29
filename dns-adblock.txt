@@ -1,4 +1,4 @@
 # Auto-updated list of ad-blocking DNS servers
-# Last Updated: 2026-12-28T18:45:39.369544+00:00
+# Last Updated: 2026-12-29T02:51:11.482351+00:00
 94.140.14.14
 94.140.14.15
